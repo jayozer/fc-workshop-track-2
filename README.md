@@ -35,7 +35,8 @@ uv sync
 ### **2. Start Workshop**
 ```bash
 # Option 1: Full workshop experience (recommended)
-python -m ipykernel install --user --name=.venv --display-name "Python (.venv)"
+#python -m ipykernel install --user --name=wandb26 --display-name "Python (wandb26)"
+python -m ipykernel install --user --name=wandb26 --display-name "Python (wandb26)"
 jupyter lab
 
 # Option 2: Individual sessions
